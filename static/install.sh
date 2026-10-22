@@ -97,7 +97,7 @@ if [ "$PLATFORM" = "macos" ]; then
 else
   . /etc/os-release
   if [[ ${ID:-} = arch || ${ID_LIKE:-} =~ (^|[[:space:]])arch($|[[:space:]]) ]]; then
-    FILENAME="Kursal_arch.pkg.tar.zst"
+    FILENAME="Kursal_arch_x86_64.pkg.tar.zst"
     INSTALL_METHOD="arch"
   elif command -v dpkg >/dev/null 2>&1; then FILENAME="Kursal_${ARCH_TAG}.deb"; INSTALL_METHOD="deb"
   elif command -v rpm  >/dev/null 2>&1; then FILENAME="Kursal_${ARCH_TAG}.rpm"; INSTALL_METHOD="rpm"
