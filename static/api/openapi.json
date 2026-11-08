@@ -11,14 +11,12 @@
       "name": "AGPL-3.0-only",
       "identifier": "AGPL-3.0-only"
     },
-    "version": "0.1.0-beta.10"
+    "version": "0.1.0-beta.14"
   },
   "paths": {
     "/contact/{contact_id}": {
       "get": {
-        "tags": [
-          "Contacts"
-        ],
+        "tags": ["Contacts"],
         "operationId": "api_contact_get",
         "parameters": [
           {
@@ -72,9 +70,7 @@
         }
       },
       "delete": {
-        "tags": [
-          "Contacts"
-        ],
+        "tags": ["Contacts"],
         "operationId": "api_contact_remove",
         "parameters": [
           {
@@ -116,9 +112,7 @@
     },
     "/contact/{contact_id}/avatar": {
       "get": {
-        "tags": [
-          "Contacts"
-        ],
+        "tags": ["Contacts"],
         "operationId": "api_contact_avatar",
         "parameters": [
           {
@@ -173,9 +167,7 @@
     },
     "/contact/{contact_id}/block": {
       "post": {
-        "tags": [
-          "Contacts"
-        ],
+        "tags": ["Contacts"],
         "operationId": "api_contact_block",
         "parameters": [
           {
@@ -227,9 +219,7 @@
     },
     "/contact/{contact_id}/profile": {
       "post": {
-        "tags": [
-          "Contacts"
-        ],
+        "tags": ["Contacts"],
         "operationId": "api_contact_share_profile",
         "parameters": [
           {
@@ -281,9 +271,7 @@
     },
     "/contact/{contact_id}/security_code": {
       "get": {
-        "tags": [
-          "Contacts"
-        ],
+        "tags": ["Contacts"],
         "operationId": "api_contact_security_code",
         "parameters": [
           {
@@ -330,9 +318,7 @@
         }
       },
       "post": {
-        "tags": [
-          "Contacts"
-        ],
+        "tags": ["Contacts"],
         "operationId": "api_contact_security_code_confirm",
         "parameters": [
           {
@@ -374,9 +360,7 @@
     },
     "/contact/{contact_id}/unblock": {
       "post": {
-        "tags": [
-          "Contacts"
-        ],
+        "tags": ["Contacts"],
         "operationId": "api_contact_unblock",
         "parameters": [
           {
@@ -428,9 +412,7 @@
     },
     "/contacts": {
       "get": {
-        "tags": [
-          "Contacts"
-        ],
+        "tags": ["Contacts"],
         "operationId": "api_contacts",
         "responses": {
           "200": {
@@ -471,9 +453,7 @@
     },
     "/contacts/blocked": {
       "get": {
-        "tags": [
-          "Contacts"
-        ],
+        "tags": ["Contacts"],
         "operationId": "api_contact_blocked_list",
         "responses": {
           "200": {
@@ -514,9 +494,7 @@
     },
     "/files/{contact_id}": {
       "post": {
-        "tags": [
-          "Messages"
-        ],
+        "tags": ["Messages"],
         "operationId": "api_files_send",
         "parameters": [
           {
@@ -595,9 +573,7 @@
     },
     "/files/{contact_id}/{offer_id}": {
       "post": {
-        "tags": [
-          "Messages"
-        ],
+        "tags": ["Messages"],
         "operationId": "api_files_accept",
         "parameters": [
           {
@@ -678,9 +654,7 @@
     },
     "/ltc/export": {
       "post": {
-        "tags": [
-          "LTC"
-        ],
+        "tags": ["LTC"],
         "operationId": "api_ltc_export",
         "responses": {
           "200": {
@@ -733,9 +707,7 @@
     },
     "/ltc/import": {
       "post": {
-        "tags": [
-          "LTC"
-        ],
+        "tags": ["LTC"],
         "operationId": "api_ltc_import",
         "requestBody": {
           "content": {
@@ -808,9 +780,7 @@
     },
     "/messages/{contact_id}": {
       "get": {
-        "tags": [
-          "Messages"
-        ],
+        "tags": ["Messages"],
         "operationId": "api_messages_get",
         "parameters": [
           {
@@ -889,9 +859,7 @@
         }
       },
       "post": {
-        "tags": [
-          "Messages"
-        ],
+        "tags": ["Messages"],
         "operationId": "api_messages_send",
         "parameters": [
           {
@@ -960,9 +928,7 @@
     },
     "/messages/{contact_id}/{message_id}": {
       "delete": {
-        "tags": [
-          "Messages"
-        ],
+        "tags": ["Messages"],
         "operationId": "api_message_delete",
         "parameters": [
           {
@@ -1011,9 +977,7 @@
         }
       },
       "patch": {
-        "tags": [
-          "Messages"
-        ],
+        "tags": ["Messages"],
         "operationId": "api_message_edit",
         "parameters": [
           {
@@ -1074,9 +1038,7 @@
     },
     "/messages/{contact_id}/{message_id}/local": {
       "delete": {
-        "tags": [
-          "Messages"
-        ],
+        "tags": ["Messages"],
         "operationId": "api_message_delete_local",
         "parameters": [
           {
@@ -1127,9 +1089,7 @@
     },
     "/messages/{contact_id}/{message_id}/pin": {
       "post": {
-        "tags": [
-          "Messages"
-        ],
+        "tags": ["Messages"],
         "operationId": "api_message_pin",
         "parameters": [
           {
@@ -1180,9 +1140,7 @@
     },
     "/messages/{contact_id}/{message_id}/reactions/{emoji}": {
       "post": {
-        "tags": [
-          "Messages"
-        ],
+        "tags": ["Messages"],
         "operationId": "api_message_reaction_add",
         "parameters": [
           {
@@ -1240,9 +1198,7 @@
         }
       },
       "delete": {
-        "tags": [
-          "Messages"
-        ],
+        "tags": ["Messages"],
         "operationId": "api_message_reaction_remove",
         "parameters": [
           {
@@ -1302,9 +1258,7 @@
     },
     "/messages/{contact_id}/{message_id}/unpin": {
       "post": {
-        "tags": [
-          "Messages"
-        ],
+        "tags": ["Messages"],
         "operationId": "api_message_unpin",
         "parameters": [
           {
@@ -1355,9 +1309,7 @@
     },
     "/nearby": {
       "get": {
-        "tags": [
-          "Nearby"
-        ],
+        "tags": ["Nearby"],
         "operationId": "api_nearby_get",
         "responses": {
           "200": {
@@ -1398,9 +1350,7 @@
     },
     "/nearby/start": {
       "post": {
-        "tags": [
-          "Nearby"
-        ],
+        "tags": ["Nearby"],
         "operationId": "api_nearby_start",
         "responses": {
           "200": {
@@ -1438,9 +1388,7 @@
     },
     "/nearby/stop": {
       "post": {
-        "tags": [
-          "Nearby"
-        ],
+        "tags": ["Nearby"],
         "operationId": "api_nearby_stop",
         "responses": {
           "200": {
@@ -1471,9 +1419,7 @@
     },
     "/nearby/{peer_id}/accept": {
       "post": {
-        "tags": [
-          "Nearby"
-        ],
+        "tags": ["Nearby"],
         "operationId": "api_nearby_accept",
         "parameters": [
           {
@@ -1515,9 +1461,7 @@
     },
     "/nearby/{peer_id}/connect/{method}": {
       "post": {
-        "tags": [
-          "Nearby"
-        ],
+        "tags": ["Nearby"],
         "operationId": "api_nearby_connect",
         "parameters": [
           {
@@ -1588,9 +1532,7 @@
     },
     "/nearby/{peer_id}/decline": {
       "post": {
-        "tags": [
-          "Nearby"
-        ],
+        "tags": ["Nearby"],
         "operationId": "api_nearby_decline",
         "parameters": [
           {
@@ -1632,9 +1574,7 @@
     },
     "/otp/fetch": {
       "post": {
-        "tags": [
-          "OTP"
-        ],
+        "tags": ["OTP"],
         "operationId": "api_otp_fetch",
         "requestBody": {
           "content": {
@@ -1692,9 +1632,7 @@
     },
     "/otp/generate": {
       "post": {
-        "tags": [
-          "OTP"
-        ],
+        "tags": ["OTP"],
         "operationId": "api_otp_generate",
         "responses": {
           "200": {
@@ -1742,9 +1680,7 @@
     },
     "/self/peer_id": {
       "get": {
-        "tags": [
-          "Self"
-        ],
+        "tags": ["Self"],
         "operationId": "api_self_get_peer_id",
         "responses": {
           "200": {
@@ -1780,9 +1716,7 @@
         }
       },
       "delete": {
-        "tags": [
-          "Self"
-        ],
+        "tags": ["Self"],
         "operationId": "api_self_rotate_peer_id",
         "responses": {
           "200": {
@@ -1823,9 +1757,7 @@
     },
     "/self/profile": {
       "get": {
-        "tags": [
-          "Self"
-        ],
+        "tags": ["Self"],
         "operationId": "api_self_get_profile",
         "responses": {
           "200": {
@@ -1861,9 +1793,7 @@
         }
       },
       "post": {
-        "tags": [
-          "Self"
-        ],
+        "tags": ["Self"],
         "operationId": "api_self_post_profile",
         "requestBody": {
           "content": {
@@ -1904,9 +1834,7 @@
     },
     "/self/user_id": {
       "get": {
-        "tags": [
-          "Self"
-        ],
+        "tags": ["Self"],
         "operationId": "api_self_get_user_id",
         "responses": {
           "200": {
@@ -1944,9 +1872,7 @@
     },
     "/typing/{contact_id}": {
       "post": {
-        "tags": [
-          "Messages"
-        ],
+        "tags": ["Messages"],
         "operationId": "api_typing",
         "parameters": [
           {
@@ -1988,9 +1914,7 @@
     },
     "/ws": {
       "get": {
-        "tags": [
-          "Events"
-        ],
+        "tags": ["Events"],
         "description": "Upgrades to a WebSocket streaming core events as JSON text frames. Frames sent by the client are ignored; close the socket to unsubscribe.",
         "operationId": "ws_handler",
         "responses": {
@@ -2032,9 +1956,7 @@
     "schemas": {
       "APIError": {
         "type": "object",
-        "required": [
-          "message"
-        ],
+        "required": ["message"],
         "properties": {
           "message": {
             "type": "string"
@@ -2043,10 +1965,7 @@
       },
       "APIEvent": {
         "type": "object",
-        "required": [
-          "event",
-          "payload"
-        ],
+        "required": ["event", "payload"],
         "properties": {
           "event": {
             "type": "string"
@@ -2058,9 +1977,7 @@
       },
       "APIFile": {
         "type": "object",
-        "required": [
-          "path"
-        ],
+        "required": ["path"],
         "properties": {
           "path": {
             "type": "string"
@@ -2069,10 +1986,7 @@
       },
       "APIFileDetails": {
         "type": "object",
-        "required": [
-          "name",
-          "size"
-        ],
+        "required": ["name", "size"],
         "properties": {
           "name": {
             "type": "string"
@@ -2086,9 +2000,7 @@
       },
       "APIMessageEdit": {
         "type": "object",
-        "required": [
-          "text"
-        ],
+        "required": ["text"],
         "properties": {
           "text": {
             "type": "string"
@@ -2097,15 +2009,10 @@
       },
       "APIMessageSend": {
         "type": "object",
-        "required": [
-          "text"
-        ],
+        "required": ["text"],
         "properties": {
           "reply_to": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": ["string", "null"]
           },
           "text": {
             "type": "string"
@@ -2114,22 +2021,14 @@
       },
       "APINearbyConnectMethod": {
         "type": "string",
-        "enum": [
-          "mdns",
-          "bluetooth"
-        ]
+        "enum": ["mdns", "bluetooth"]
       },
       "APISelfProfile": {
         "type": "object",
-        "required": [
-          "username"
-        ],
+        "required": ["username"],
         "properties": {
           "avatar": {
-            "type": [
-              "array",
-              "null"
-            ],
+            "type": ["array", "null"],
             "items": {
               "type": "integer",
               "format": "int32",
@@ -2143,10 +2042,7 @@
       },
       "CallDetailsDto": {
         "type": "object",
-        "required": [
-          "outcome",
-          "durationMs"
-        ],
+        "required": ["outcome", "durationMs"],
         "properties": {
           "durationMs": {
             "type": "integer",
@@ -2172,10 +2068,7 @@
         ],
         "properties": {
           "avatarPath": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": ["string", "null"]
           },
           "blocked": {
             "type": "boolean"
@@ -2210,16 +2103,10 @@
       },
       "FileDetailsDto": {
         "type": "object",
-        "required": [
-          "filename",
-          "sizeBytes"
-        ],
+        "required": ["filename", "sizeBytes"],
         "properties": {
           "autodownloadPath": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": ["string", "null"]
           },
           "filename": {
             "type": "string"
@@ -2307,10 +2194,7 @@
             "minimum": 0
           },
           "replyTo": {
-            "type": [
-              "string",
-              "null"
-            ]
+            "type": ["string", "null"]
           },
           "status": {
             "type": "string"
@@ -2327,18 +2211,11 @@
       },
       "NearbyOrigin": {
         "type": "string",
-        "enum": [
-          "Bluetooth",
-          "mDNS"
-        ]
+        "enum": ["Bluetooth", "mDNS"]
       },
       "NearbyPeerResponse": {
         "type": "object",
-        "required": [
-          "peerId",
-          "sessionName",
-          "origin"
-        ],
+        "required": ["peerId", "sessionName", "origin"],
         "properties": {
           "origin": {
             "$ref": "#/components/schemas/NearbyOrigin"
@@ -2353,9 +2230,7 @@
       },
       "OtpResponse": {
         "type": "object",
-        "required": [
-          "otp"
-        ],
+        "required": ["otp"],
         "properties": {
           "otp": {
             "type": "string"
@@ -2364,10 +2239,7 @@
       },
       "PinDetailsDto": {
         "type": "object",
-        "required": [
-          "targetId",
-          "pinned"
-        ],
+        "required": ["targetId", "pinned"],
         "properties": {
           "pinned": {
             "type": "boolean"
@@ -2379,10 +2251,7 @@
       },
       "ReactionResponse": {
         "type": "object",
-        "required": [
-          "emoji",
-          "userId"
-        ],
+        "required": ["emoji", "userId"],
         "properties": {
           "emoji": {
             "type": "string"

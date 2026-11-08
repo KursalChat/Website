@@ -15,6 +15,7 @@ export type DownloadLink = {
   label: string;
   url: string;
   arch?: Architecture;
+  new_tab?: boolean;
 };
 
 export const platforms: {
@@ -115,13 +116,31 @@ export const platforms: {
     name: "Android",
     icon: SiAndroid,
     description: "Requires Android 8.0 or later",
-    links: [{ id: "apk", label: "APK", url: `${DOWNLOAD_PREFIX}/Kursal.apk` }],
+    links: [
+      {
+        id: "play-store",
+        label: "Play Store",
+        url: "https://play.google.com/store/apps/details?id=chat.kursal",
+        new_tab: true,
+      },
+      { id: "apk", label: "APK", url: `${DOWNLOAD_PREFIX}/Kursal.apk` },
+    ],
   },
   {
     id: "ios" as OSId,
     name: "iOS",
     icon: SiIos,
-    description: "Requires iOS 15.6 or later",
-    links: [{ id: "ipa", label: "IPA", url: `${DOWNLOAD_PREFIX}/Kursal.ipa` }],
+    description:
+      "Requires iOS 16 or later (we are in the process of publishing on the app store)",
+    links: [
+      // not available yet
+      // {
+      //   id: "app-store",
+      //   label: "App Store",
+      //   url: "https://apps.apple.com/us/app/kursal/id6807047934",
+      //   new_tab: true,
+      // },
+      { id: "ipa", label: "IPA", url: `${DOWNLOAD_PREFIX}/Kursal.ipa` },
+    ],
   },
 ];

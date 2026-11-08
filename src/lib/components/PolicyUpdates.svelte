@@ -59,9 +59,9 @@
     </div>
   {:else}
     <p class="mb-4 text-sm leading-relaxed text-kursal-300">
-      A separate list, used only to announce changes to these terms and to our
-      privacy policy. Nothing else is ever sent to it. Unsubscribe anytime via
-      the link in any email, and see our
+      Used only to announce changes to these terms and to our privacy policy.
+      Nothing else is ever sent to it. Unsubscribe anytime via the link in any
+      email, and see our
       <a
         href="/privacy"
         class="text-accent-400 underline underline-offset-2 hover:text-accent-300"

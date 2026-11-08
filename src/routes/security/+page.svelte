@@ -13,7 +13,7 @@
   import { repository, PAPER_URL, SITE_URL, SITE_OG } from "#lib/const.ts";
 
   const pageUrl = `${SITE_URL}/security`;
-  const lastUpdated = "27 July 2026";
+  const lastUpdated = "8 November 2026";
 </script>
 
 <svelte:head>
@@ -121,49 +121,30 @@
         depends on a messenger today, use one that has been audited.
       </p>
     </div>
-    <p>
-      Some weaknesses are inherent to the design rather than bugs waiting to be
-      fixed, so it is only fair to name them here rather than leave them in the
-      paper:
-    </p>
+    <p>Some weaknesses exist and are inherent to the design.</p>
     <ul class="mt-1 space-y-2 font-mono text-sm text-kursal-300">
       <li class="flex gap-2.5">
         <span class="shrink-0 text-party-400">▸</span>
         <span
-          >Contacts added with a Long-Term Code have weaker forward secrecy for
-          the first few messages of a conversation, until the Double Ratchet
-          takes its first step. Contacts added with a one-time password or
-          Nearby Share do not have this trade-off.</span
-        >
-      </li>
-      <li class="flex gap-2.5">
-        <span class="shrink-0 text-party-400">▸</span>
-        <span
-          >Peer ID rotation hides you from passive observers, not from a relay
-          that is actively carrying your traffic. That relay sees a stable IP
-          address, and the address update you send after rotating links your old
-          and new IDs. Use Tor or a VPN if that matters to you.</span
+          >Your IP address is visible to your contacts and relays. Use Tor or a
+          VPN if that matters to you.</span
         >
       </li>
       <li class="flex gap-2.5">
         <span class="shrink-0 text-party-400">▸</span>
         <span
           >Encryption protects content, not the fact that you are using Kursal
-          at all. Nothing in the design hides that from your network.</span
+          at all.</span
+        >
+      </li>
+      <li class="flex gap-2.5">
+        <span class="shrink-0 text-party-400">▸</span>
+        <span
+          >Contacts added with a Long-Term Code have weaker forward secrecy for
+          the first few messages of a conversation.</span
         >
       </li>
     </ul>
-    <p>
-      All three are documented in more detail, with the reasoning behind them,
-      in our
-      <a
-        href={PAPER_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-        class="text-accent-400 underline underline-offset-2 hover:text-accent-300"
-        >technical paper</a
-      >.
-    </p>
   </DocSection>
 
   <DocSection n="03" title="Vulnerability Disclosure">
@@ -233,14 +214,9 @@
           over research we authorised, we will say so publicly and in writing.
           Accidents happen while testing: if you break something or reach data
           you did not expect to reach, stop, tell us, and we will treat that as
-          part of the report rather than as a problem.
+          part of the report.
         </p>
       </div>
-      <p class="mt-4 text-sm leading-relaxed text-kursal-300">
-        This is our promise, not a court's. It cannot bind a prosecutor or a
-        third party whose systems you touch, which is exactly why the boundaries
-        below matter.
-      </p>
     </div>
 
     <div class="mt-6 grid gap-6 md:grid-cols-2">
@@ -295,10 +271,6 @@
             <span class="shrink-0 text-party-400">✗</span>
             <span>Social engineering, phishing, or physical access</span>
           </li>
-          <li class="flex gap-2.5">
-            <span class="shrink-0 text-party-400">✗</span>
-            <span>Automated scanner output with no demonstrated impact</span>
-          </li>
         </ul>
       </div>
     </div>
@@ -308,15 +280,8 @@
         No Bug Bounty
       </h3>
       <p class="text-sm leading-relaxed text-kursal-300">
-        We do not pay for reports. Kursal is a student project with no revenue,
-        and the money simply is not there. Saying so up front seems better than
-        letting you find out after the work. What we can offer is a real answer
-        from the person who wrote the code, a fix, and credit in our
-        <a
-          href="/credits"
-          class="text-accent-400 underline underline-offset-2 hover:text-accent-300"
-          >security acknowledgments</a
-        > if you want it.
+        We sadly do not pay for reports. Kursal is a student project with no
+        revenue, and the money simply is not there.
       </p>
     </div>
 

@@ -5,7 +5,7 @@
   import { repository, email, SITE_OG, SITE_URL } from "#lib/const.ts";
 
   const pageUrl = `${SITE_URL}/privacy`;
-  const lastUpdated = "27 July 2026";
+  const lastUpdated = "8 November 2026";
 </script>
 
 <svelte:head>
@@ -46,16 +46,18 @@
   <DocSection n="01" title="Our Commitment">
     <p>
       Kursal is built with privacy as its foundation. We believe your
-      conversations belong to you, and we've designed our system so that we
-      literally cannot read your messages. What we cannot hide is described just
-      as plainly further down: relays see some metadata, and the network stores
-      encrypted messages for contacts who are offline.
+      conversations belong to you, and we've designed our system so that we (or
+      anyone!) literally cannot read your messages.
+      <br /><br />
+      <b>TLDR</b>: we basically don't collect anything, relays see your IP and
+      your messages can be stored encrypted on relays while your contact is
+      offline.
     </p>
   </DocSection>
 
   <DocSection n="02" title="Who Is Responsible">
     <p>
-      The data controller for everything described here is Erik L.P., also known
+      The data controller for everything described here is Erik LP, also known
       as Kubik (a pseudonym), reachable at
       <a
         href="mailto:kubik@kursal.chat"
@@ -137,25 +139,14 @@
       </li>
     </ul>
     <p class="mt-3">
-      A crash report tells us what went wrong, not who you are. It contains the
-      error and the technical state of the app when it failed, the Kursal
-      version, and your operating system and its version. It never contains
-      messages, contacts, or encryption keys. The crash pop-up shows you the
-      exact report before anything is sent, so you never have to take that on
-      trust: read it, and send it only if you are happy with what is in it.
+      Crash reports only contain: Kursal version, your operating system and its
+      version and the crash content. It never contains messages, contacts or
+      keys. The app will show you exactly what is sent.
     </p>
     <p>
       We never share, sell, or otherwise hand off any of this to anyone. Both
       mailing lists are separate from each other, and you can leave either at
       any time using the link in every email we send, or by writing to us.
-    </p>
-    <p>
-      One technical note for completeness: whenever you hand us any of this,
-      subscribing or sending a crash report, the request itself carries your IP
-      address to our server in Germany, as every request on the web does. We use
-      it only to receive and answer that request, and do not log or keep it. The
-      legal basis is our legitimate interest under Article 6(1)(f) GDPR in
-      operating the endpoint securely.
     </p>
   </DocSection>
 
@@ -176,7 +167,7 @@
       </li>
       <li class="flex gap-2.5">
         <span class="shrink-0 text-accent-500">▸</span>
-        <span class="text-kursal-200">When you send messages</span>
+        <span class="text-kursal-200">'When' you send messages</span>
       </li>
       <li class="flex gap-2.5">
         <span class="shrink-0 text-accent-500">▸</span>
@@ -198,10 +189,7 @@
     <p>
       Handling this metadata is unavoidable if a message is to reach anyone at
       all, so the legal basis for it is our legitimate interest under Article
-      6(1)(f) GDPR in routing traffic and keeping the network running. The
-      balance is deliberately tipped towards you: nothing is retained, nothing
-      is decryptable, Peer IDs rotate on their own, and you can route around us
-      entirely by picking different relays or running your own.
+      6(1)(f) GDPR in routing traffic and keeping the network running.
     </p>
   </DocSection>
 
@@ -228,20 +216,14 @@
       </li>
     </ul>
     <p class="mt-3">
-      A node holding one of these records sees an opaque, random-looking key and
-      a block of ciphertext. It cannot decrypt the record, tell whose it is,
-      tell that two records belong to the same conversation, or work out who
-      published it. Offline bundles carry no signature and no sender key of any
-      kind. Nothing needs to be deleted by hand, because every record expires by
-      itself.
+      A node holding one of these records sees an opaque, random-looking
+      ciphertext. It cannot decrypt the record, tell whose it is or tell that
+      two records belong to the same conversation.
     </p>
     <p>
       This storage exists so that two people are not required to be online at
       the same moment, and its legal basis is our legitimate interest under
-      Article 6(1)(f) GDPR in delivering messages you asked us to deliver. As
-      with relays, most nodes are not ours, and we cannot make promises on
-      behalf of the people who run them. What we can promise is that the design
-      leaves them nothing worth having.
+      Article 6(1)(f) GDPR in delivering messages you asked us to deliver.
     </p>
   </DocSection>
 
@@ -280,10 +262,11 @@
         rel="noopener noreferrer"
         class="text-accent-400 underline underline-offset-2 hover:text-accent-300"
         >OpenCollective</a
-      >, that donation is handled entirely by OpenCollective as its own data controller,
-      under their own privacy policy, and processed in the United States outside
-      the EU under the safeguards OpenCollective puts in place. We never see your payment
-      details, only the name and message you choose to leave.
+      >, that donation is handled entirely by OpenCollective as its own data
+      controller, under their own privacy policy, and processed in the United
+      States outside the EU under the safeguards OpenCollective puts in place.
+      We never see your payment details, only the name and message you choose to
+      leave.
     </p>
   </DocSection>
 

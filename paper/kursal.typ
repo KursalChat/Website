@@ -147,17 +147,14 @@ $"memory" = 256 "MiB"$, $"iterations" = 1$, $"parallelism" = 1$. The high memory
     inset: 6pt,
     align: horizon,
     table.header([*CPU*], [Time per iteration], [Iter./sec. \ (threaded)]),
-    // [Intel Core \ i5-14600kf], [709.5 ms \ 35.6 ms (threaded)], "28.07",
-    // ender (obsolete)
-
-    [MacBook \ Pro M5], [194.9 ms \ 19.6 ms (threaded)], "51.15",
+    [MacBook \ Pro M5], [189.2 ms \ 19.0 ms (threaded)], "52.71",
     // kubik
+
+    [Intel Core \ i5-14600kf], [605.2 ms \ 30.4 ms (threaded)], "32.89",
+    // ender
 
     [Intel Core \ i5-12400F], [497.8 ms \ 41.6 ms (threaded)], "24.02",
     // nite
-
-    // [Intel Core \ i5-10310U], [1536ms \ 192.5ms (threaded)], "5.20",
-    // koschi
 
     [Google \ Pixel 8], [1510 ms \ 169 ms (threaded)], "5.93",
     // arlo

@@ -42,7 +42,7 @@
 </svelte:head>
 
 <DocPage
-  file="terms.txt"
+  file="terms.md"
   title="Terms of Service"
   stamp="AGPL-3.0"
   subtitle="Open-source, decentralized, and peer-to-peer. Understand how Kursal works and your responsibilities."
@@ -59,12 +59,9 @@
       across it.
     </p>
     <p>
-      Kursal is maintained by one independent developer, Kubik, who operates a
-      small part of the surrounding infrastructure: this website, the download
-      server, the newsletter and policy update lists, the crash report endpoint,
-      and some of the public nodes. Others have contributed to the project, but
-      Kubik alone is responsible for these services and is the person these
-      terms bind. What those services can and cannot see is described in our
+      Kursal is maintained by one independent developer, Kubik, who operates:
+      this website, the newsletter, the crash report endpoint, and some of the
+      public nodes. What those services can and cannot see is described in our
       <a
         href="/privacy"
         class="text-accent-400 underline underline-offset-2 hover:text-accent-300"
@@ -86,17 +83,7 @@
       <li class="flex gap-2.5">
         <span class="shrink-0 text-accent-500">▸</span>
         <span class="text-kursal-200"
-          >The download server and the installer scripts we host</span
-        >
-      </li>
-      <li class="flex gap-2.5">
-        <span class="shrink-0 text-accent-500">▸</span>
-        <span class="text-kursal-200">The API documentation service</span>
-      </li>
-      <li class="flex gap-2.5">
-        <span class="shrink-0 text-accent-500">▸</span>
-        <span class="text-kursal-200"
-          >The newsletter and policy update mailing lists</span
+          >The newsletter and other mailing lists</span
         >
       </li>
       <li class="flex gap-2.5">
@@ -155,7 +142,6 @@
   </DocSection>
 
   <DocSection n="04" title="Who Can Use Kursal">
-    <p>Two different rules apply, because they answer different questions.</p>
     <ul class="mt-1 space-y-2 font-mono text-sm">
       <li class="flex gap-2.5">
         <span class="shrink-0 text-accent-500">▸</span>
@@ -176,8 +162,7 @@
     </ul>
     <p class="mt-3">
       We do not knowingly collect anything from anyone below the age of digital
-      consent. The Kursal software itself is licensed under the AGPL-3.0 and is
-      not subject to either rule.
+      consent.
     </p>
   </DocSection>
 
@@ -226,13 +211,6 @@
         >
       </li>
     </ul>
-    <p>
-      We may stop serving a peer that is attacking or overloading our own nodes,
-      and where we are actually able to identify one, we will stop serving
-      anyone who repeatedly uses our services to infringe copyright. Both are
-      limited to the services we run: we cannot remove anyone from the Kursal
-      network itself, and we do not have that power by design.
-    </p>
   </DocSection>
 
   <DocSection n="06" title="Our Role: Forwarding and Storage">
@@ -260,7 +238,7 @@
       In both roles a node holds an opaque, random-looking key and a block of
       ciphertext. It cannot decrypt a record, tell whose it is, link two records
       to the same conversation, or work out who published one. That is a
-      property of the design, not a policy we could change on request.
+      property of the design.
     </p>
   </DocSection>
 
@@ -274,8 +252,7 @@
       >
       with everything you can give us: what the content is, why you believe it is
       illegal, where it is, and how to reach you. We accept notices in English and
-      French, by email, from anyone. We confirm receipt, and we tell you what we decided
-      and why.
+      French. We confirm receipt, and we tell you what we decided and why.
     </p>
     <p>
       Be aware of what we can honestly promise. A stored record is ciphertext
@@ -325,9 +302,6 @@
         THE COST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION.
       </p>
     </div>
-    <p class="font-mono text-sm text-kursal-400">
-      Sections 15 and 16 of the GNU Affero General Public License, version 3.
-    </p>
     <p>
       The services we operate are provided free of charge, without any guarantee
       of availability, and may change or shut down at any time.
@@ -365,11 +339,6 @@
         <span class="text-kursal-200">Any actions taken by other users</span>
       </li>
     </ul>
-    <p>
-      Nothing in these terms limits our liability for wilful misconduct, gross
-      negligence, death or personal injury, or for anything else that the law
-      applying to you does not permit us to limit.
-    </p>
   </DocSection>
 
   <DocSection n="11" title="Changes to These Terms">

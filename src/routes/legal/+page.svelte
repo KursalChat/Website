@@ -4,7 +4,7 @@
   import { email, SITE_OG, SITE_URL } from "#lib/const.ts";
 
   const pageUrl = `${SITE_URL}/legal`;
-  const lastUpdated = "27 July 2026";
+  const lastUpdated = "8 November 2026";
 </script>
 
 <svelte:head>
@@ -45,19 +45,12 @@
       sells nothing. It accepts voluntary donations, which go towards hosting.
     </p>
     <p>
-      The publisher exercises the right of a non-professional individual under
-      article 6 III-2 of the French LCEN to remain anonymous on the site itself.
-      This is a deliberate choice, not an omission: our identity and contact
-      details are held by our host, named in section 02, who is required to
-      disclose them to a judicial authority on request.
-    </p>
-    <p>
       For anything at all, write to
       <a
         href={"mailto:" + email}
         class="text-accent-400 underline underline-offset-2 hover:text-accent-300"
         >{email}</a
-      >. We answer.
+      >.
     </p>
   </DocSection>
 
@@ -95,10 +88,8 @@
 
   <DocSection n="03" title="Everything Else">
     <p>
-      The mailing lists, the analytics, and the crash report endpoint do not run
-      on Cloudflare. They run in Germany on hardware we own and administer
-      ourselves, not rented, not colocated, with no hosting provider or
-      datacenter operator in between.
+      The mailing lists, the analytics, and the crash report endpoint runs in
+      Germany on hardware we own.
     </p>
     <p>
       The nodes that carry Kursal traffic are operated partly by us and partly
@@ -121,8 +112,7 @@
         href={"mailto:" + email}
         class="text-accent-400 underline underline-offset-2 hover:text-accent-300"
         >{email}</a
-      >. We accept notices in English and French. This is our point of contact
-      under Articles 11 and 12 of the Digital Services Act.
+      >. We accept notices in English and French.
     </p>
     <p>
       When a node forwards traffic it is a mere conduit; when it holds an

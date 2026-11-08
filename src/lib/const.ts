@@ -17,4 +17,4 @@ export const DOWNLOAD_PREFIX = "https://app.kursal.chat";
 
 export const RELEASE_STATUS = "Public Beta Out Now";
 
-export const TERMS_LAST_UPDATED = "2026-07-27";
+export const TERMS_LAST_UPDATED = "2026-11-08";

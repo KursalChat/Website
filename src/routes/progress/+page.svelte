@@ -52,8 +52,7 @@
     },
     {
       title: "Offline messaging",
-      description:
-        "Send and receive messages when contacts are offline. Prototype worked the first time on May 13th!!",
+      description: "Send and receive messages when contacts are offline.",
       status: "completed",
       date: "July 22nd, 2026",
     },
@@ -65,19 +64,18 @@
       date: "July 27th, 2026",
     },
     {
+      title: "Broadcast Channels",
+      description: "Broadcast channels for community announcements.",
+      status: "future",
+    },
+    {
       title: "First Public Release",
-      description:
-        "First stable v0.1 release of Kursal! Targeting August 2026. (after the 20th)",
+      description: "First stable v0.1 release of Kursal!",
       status: "in-progress",
     },
     {
       title: "Groups",
       description: "Support for group conversations.",
-      status: "future",
-    },
-    {
-      title: "Broadcast Channels",
-      description: "Broadcast channels for community announcements.",
       status: "future",
     },
   ];

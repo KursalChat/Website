@@ -4,9 +4,7 @@
   const toggle = document.getElementById("local-node-dismiss");
 
   const read = () =>
-    document.cookie
-      .split("; ")
-      .some((entry) => entry === `${NAME}=1`);
+    document.cookie.split("; ").some((entry) => entry === `${NAME}=1`);
 
   const write = (dismissed) => {
     const secure = location.protocol === "https:" ? "; Secure" : "";

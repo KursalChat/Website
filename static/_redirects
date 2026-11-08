@@ -1,6 +1,9 @@
 /repository https://github.com/KursalChat/Kursal 301
 /mirror https://codeberg.org/Kursal/Kursal 301
 
+/playstore https://play.google.com/store/apps/details?id=chat.kursal 301
+/appstore https://apps.apple.com/us/app/kursal/id6807047934 301
+
 /issues https://github.com/KursalChat/Kursal/issues 301
 /vulnerability https://github.com/KursalChat/Kursal/security/advisories/new 301
 /trademark https://github.com/KursalChat/Kursal/blob/dev/TRADEMARK.md 301

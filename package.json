@@ -12,8 +12,6 @@
     "preview": "vite preview",
     "check": "svelte-check --tsgo",
     "check:watch": "svelte-check --tsgo --watch",
-    "format": "prettier --write .",
-    "format:check": "prettier --check .",
     "paper": "typst compile paper/kursal.typ static/kursal.pdf && echo 'Compiled paper!'",
     "generate-og": "bun assets/og/render.ts",
     "generate-dmg": "\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --hide-scrollbars --window-size=820,500 --screenshot=mac-dmg-background.png assets/dmg.html && sips -s format jpeg mac-dmg-background.png --out mac-dmg-background.jpg && rm mac-dmg-background.png && mv mac-dmg-background.jpg ../Kursal/assets"
@@ -25,20 +23,17 @@
   "private": true,
   "type": "module",
   "devDependencies": {
-    "@sveltejs/adapter-static": "^4.0.0",
-    "@sveltejs/kit": "^3.1.0",
+    "@sveltejs/adapter-static": "^4.0.1",
+    "@sveltejs/kit": "^3.1.1",
     "@sveltejs/vite-plugin-svelte": "^7.3.1",
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.5",
     "@tsconfig/svelte": "^5.0.8",
-    "@types/node": "^26.6.5",
-    "prettier": "^3.9.10",
-    "prettier-plugin-svelte": "^4.1.1",
-    "prettier-plugin-tailwindcss": "^0.8.1",
-    "svelte": "^5.57.2",
-    "svelte-check": "^4.7.7",
-    "tailwindcss": "^4.3.3",
+    "@types/node": "^26.6.6",
+    "svelte": "^5.57.3",
+    "svelte-check": "^4.7.8",
+    "tailwindcss": "^4.3.5",
     "typescript": "~6.0.3",
-    "vite": "^8.3.5"
+    "vite": "^8.3.6"
   },
   "imports": {
     "#lib": "./src/lib/index.ts",

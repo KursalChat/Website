@@ -34,7 +34,11 @@
 
     setTimeout(() => {
       if (fileURL) {
-        window.location.href = fileURL;
+        if (file.new_tab) {
+          window.open(fileURL, "_blank", "noopener");
+        } else {
+          window.location.href = fileURL;
+        }
       }
     }, 150);
   });
@@ -69,6 +73,7 @@
 
         <a
           href={fileURL}
+          target="_blank"
           class="text-accent-400 underline underline-offset-2 hover:text-accent-300"
           >If not, click here</a
         >.
