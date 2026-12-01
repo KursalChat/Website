@@ -33,12 +33,8 @@
     });
 
     setTimeout(() => {
-      if (fileURL) {
-        if (file.new_tab) {
-          window.open(fileURL, "_blank", "noopener");
-        } else {
-          window.location.href = fileURL;
-        }
+      if (fileURL && !file.new_tab) {
+        window.location.href = fileURL;
       }
     }, 150);
   });

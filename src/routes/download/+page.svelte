@@ -101,7 +101,7 @@
 
   function handleDownloadClick(
     platformId: OSId,
-    linkId: string,
+    link: DownloadLink,
     event: MouseEvent,
   ) {
     if (
@@ -116,9 +116,13 @@
 
     event.preventDefault();
 
+    if (link.new_tab) {
+      window.open(link.url, "_blank", "noopener");
+    }
+
     const params = new URLSearchParams({
       platform: platformId,
-      id: linkId,
+      id: link.id,
     });
     window.location.href = `/thanks?${params.toString()}`;
   }
@@ -227,7 +231,7 @@
           <a
             href={link.url}
             aria-label="Download Linux {archLabel} {link.label}"
-            onclick={(e) => handleDownloadClick("linux", link.id, e)}
+            onclick={(e) => handleDownloadClick("linux", link, e)}
             class="flex w-full items-center justify-center gap-2 px-4 py-3 font-mono text-sm text-kursal-50 transition-colors hover:bg-kursal-700"
           >
             <Download
@@ -451,7 +455,7 @@
                   <a
                     href={link.url}
                     onclick={(e) =>
-                      handleDownloadClick(platform.id, link.id, e)}
+                      handleDownloadClick(platform.id, link, e)}
                     class="inline-flex w-full items-center justify-center gap-2 rounded-sm border border-kursal-600 bg-kursal-700 px-4 py-2 font-mono text-sm font-medium text-kursal-50 transition-colors hover:bg-kursal-600 md:w-[220px]"
                   >
                     <Download

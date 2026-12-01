@@ -131,8 +131,14 @@ export const platforms: {
     name: "iOS",
     icon: SiIos,
     description:
-      "Requires iOS 16 or later (we are in the process of publishing on the app store)",
+      "Requires iOS 16 or later (public beta on TestFlight, App Store is WIP)",
     links: [
+      {
+        id: "testflight",
+        label: "TestFlight",
+        url: "https://testflight.apple.com/join/TyEmk31z",
+        new_tab: true,
+      },
       // not available yet
       // {
       //   id: "app-store",
