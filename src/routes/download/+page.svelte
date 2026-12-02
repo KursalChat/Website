@@ -454,8 +454,7 @@
                 {#each platform.links as link}
                   <a
                     href={link.url}
-                    onclick={(e) =>
-                      handleDownloadClick(platform.id, link, e)}
+                    onclick={(e) => handleDownloadClick(platform.id, link, e)}
                     class="inline-flex w-full items-center justify-center gap-2 rounded-sm border border-kursal-600 bg-kursal-700 px-4 py-2 font-mono text-sm font-medium text-kursal-50 transition-colors hover:bg-kursal-600 md:w-[220px]"
                   >
                     <Download

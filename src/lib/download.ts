@@ -130,22 +130,20 @@ export const platforms: {
     id: "ios" as OSId,
     name: "iOS",
     icon: SiIos,
-    description:
-      "Requires iOS 16 or later (public beta on TestFlight, App Store is WIP)",
+    description: "Requires iOS 15.6 or later",
     links: [
       {
+        id: "app-store",
+        label: "App Store",
+        url: "https://apps.apple.com/us/app/kursal/id6807047934",
+        new_tab: true,
+      },
+      {
         id: "testflight",
-        label: "TestFlight",
+        label: "TestFlight (beta)",
         url: "https://testflight.apple.com/join/TyEmk31z",
         new_tab: true,
       },
-      // not available yet
-      // {
-      //   id: "app-store",
-      //   label: "App Store",
-      //   url: "https://apps.apple.com/us/app/kursal/id6807047934",
-      //   new_tab: true,
-      // },
       { id: "ipa", label: "IPA", url: `${DOWNLOAD_PREFIX}/Kursal.ipa` },
     ],
   },
